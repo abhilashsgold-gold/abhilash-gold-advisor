@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
   <!-- SEO Meta Tags -->
-  <title>ABHILASH S | Gold Plan Advisor — Kerala</title>
+  <title>Abhilash S — Gold Plan Advisor | Kerala</title>
   <meta name="description" content="Bespoke guidance on monthly gold jewellery savings plans across Thiruvananthapuram, Kollam, Kayamkulam, Kottayam & Ernakulam." />
   <meta name="theme-color" content="#ffffff" />
 
@@ -63,7 +63,7 @@
       letter-spacing: -0.02em;
     }
 
-    /* Minimalist Branded Header */
+    /* Clean Branded Header */
     header {
       position: sticky;
       top: 0;
@@ -71,45 +71,38 @@
       background: rgba(255, 255, 255, 0.96);
       backdrop-filter: blur(12px);
       border-bottom: 1px solid var(--line);
-      padding: 18px 7%;
+      padding: 20px 7%;
       display: flex;
       justify-content: space-between;
       align-items: center;
+      gap: 20px;
     }
 
-    .brand-logo {
+    .brand-name {
       text-decoration: none;
-      display: flex;
-      align-items: center;
-      gap: 12px;
-    }
-
-    .monogram {
-      width: 38px;
-      height: 38px;
-      border: 1px solid var(--gold-accent);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-family: 'DM Sans', sans-serif;
-      font-size: 1rem;
-      font-weight: 600;
-      color: var(--gold-accent);
-    }
-
-    .brand-text strong {
-      display: block;
-      font-family: 'DM Sans', sans-serif;
-      font-size: 0.98rem;
-      font-weight: 600;
-      letter-spacing: 1.5px;
+      display: inline-flex;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 10px;
       color: var(--text-primary);
-      line-height: 1.2;
     }
 
-    .brand-text span {
-      font-size: 0.72rem;
-      letter-spacing: 1.8px;
+    .brand-name strong {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 1.15rem;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      color: var(--text-primary);
+    }
+
+    .brand-divider {
+      color: var(--gold-accent);
+      font-weight: 400;
+    }
+
+    .brand-name span {
+      font-size: 0.82rem;
+      letter-spacing: 1.4px;
       text-transform: uppercase;
       color: var(--gold-accent);
       font-weight: 500;
@@ -488,6 +481,14 @@
       nav {
         display: none;
       }
+      .brand-name {
+        justify-content: center;
+        text-align: center;
+        gap: 6px;
+      }
+      header {
+        justify-content: center;
+      }
       .hero {
         padding: 56px 6%;
       }
@@ -534,12 +535,10 @@
 <body>
 
   <header>
-    <a href="#" class="brand-logo">
-      <div class="monogram">AS</div>
-      <div class="brand-text">
-        <strong>ABHILASH S</strong>
-        <span>Gold Plan Advisor</span>
-      </div>
+    <a href="#" class="brand-name">
+      <strong>Abhilash S</strong>
+      <span class="brand-divider">—</span>
+      <span>Gold Plan Advisor</span>
     </a>
     <nav>
       <a href="#advisory">Advisory</a>
@@ -704,7 +703,7 @@
   </main>
 
   <footer>
-    <div>ABHILASH S — Gold Plan Advisor</div>
+    <div>Abhilash S — Gold Plan Advisor</div>
     <div>Thiruvananthapuram • Kollam • Kayamkulam • Kottayam • Ernakulam</div>
   </footer>
 
