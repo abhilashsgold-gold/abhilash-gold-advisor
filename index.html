@@ -9,10 +9,10 @@
   <meta name="description" content="Bespoke guidance on monthly gold jewellery savings plans across Thiruvananthapuram, Kollam, Kayamkulam, Kottayam & Ernakulam." />
   <meta name="theme-color" content="#ffffff" />
 
-  <!-- Premium Typography -->
+  <!-- Clean, Highly Readable Premium Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 
   <!-- Local Business SEO Schema -->
   <script type="application/ld+json">
@@ -31,12 +31,11 @@
     :root {
       --bg-white: #ffffff;
       --bg-soft: #faf8f5;
-      --text-primary: #141414;
-      --text-secondary: #595959;
-      --gold-accent: #9e7b36;
-      --gold-hover: #7d6026;
-      --gold-tint: #f5efe2;
-      --line: #eae5dc;
+      --text-primary: #111111;
+      --text-secondary: #3f3f46;
+      --gold-accent: #966f28;
+      --gold-hover: #75551b;
+      --line: #e4dfd5;
     }
 
     * {
@@ -50,16 +49,17 @@
     }
 
     body {
-      font-family: 'Inter', -apple-system, sans-serif;
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
       background-color: var(--bg-white);
       color: var(--text-primary);
-      line-height: 1.65;
+      line-height: 1.7;
+      font-size: 16px;
       -webkit-font-smoothing: antialiased;
     }
 
     h1, h2, .serif {
-      font-family: 'Cormorant Garamond', Georgia, serif;
-      font-weight: 600;
+      font-family: 'Playfair Display', Georgia, serif;
+      font-weight: 700;
     }
 
     /* Minimalist Branded Header */
@@ -67,10 +67,10 @@
       position: sticky;
       top: 0;
       z-index: 100;
-      background: rgba(255, 255, 255, 0.92);
+      background: rgba(255, 255, 255, 0.96);
       backdrop-filter: blur(12px);
       border-bottom: 1px solid var(--line);
-      padding: 20px 7%;
+      padding: 18px 7%;
       display: flex;
       justify-content: space-between;
       align-items: center;
@@ -84,48 +84,49 @@
     }
 
     .monogram {
-      width: 38px;
-      height: 38px;
-      border: 1px solid var(--gold-accent);
+      width: 40px;
+      height: 40px;
+      border: 1.5px solid var(--gold-accent);
       display: flex;
       align-items: center;
       justify-content: center;
-      font-family: 'Cormorant Garamond', serif;
-      font-size: 1.25rem;
+      font-family: 'Playfair Display', serif;
+      font-size: 1.2rem;
       font-weight: 700;
       color: var(--gold-accent);
-      letter-spacing: 1px;
+      letter-spacing: 0.5px;
     }
 
     .brand-text strong {
       display: block;
-      font-family: 'Cormorant Garamond', serif;
-      font-size: 1.3rem;
-      letter-spacing: 2px;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1.05rem;
+      font-weight: 700;
+      letter-spacing: 1.5px;
       color: var(--text-primary);
-      line-height: 1;
+      line-height: 1.2;
     }
 
     .brand-text span {
-      font-size: 0.68rem;
-      letter-spacing: 2.5px;
+      font-size: 0.72rem;
+      letter-spacing: 2px;
       text-transform: uppercase;
       color: var(--gold-accent);
-      font-weight: 500;
+      font-weight: 600;
     }
 
     nav {
       display: flex;
-      gap: 32px;
+      gap: 30px;
     }
 
     nav a {
       text-decoration: none;
       color: var(--text-secondary);
-      font-size: 0.85rem;
-      letter-spacing: 0.8px;
+      font-size: 0.88rem;
+      letter-spacing: 0.6px;
       text-transform: uppercase;
-      font-weight: 500;
+      font-weight: 600;
       transition: color 0.25s;
     }
 
@@ -135,45 +136,43 @@
 
     /* Editorial Hero Section */
     .hero {
-      padding: 110px 7% 100px;
+      padding: 96px 7% 88px;
       max-width: 1240px;
       margin: 0 auto;
       display: grid;
       grid-template-columns: 1.2fr 0.8fr;
-      gap: 60px;
+      gap: 56px;
       align-items: center;
     }
 
     .eyebrow {
-      font-size: 0.75rem;
+      font-size: 0.78rem;
       text-transform: uppercase;
-      letter-spacing: 3px;
+      letter-spacing: 2.5px;
       color: var(--gold-accent);
-      font-weight: 600;
-      margin-bottom: 18px;
+      font-weight: 700;
+      margin-bottom: 16px;
       display: block;
     }
 
     .hero h1 {
-      font-size: clamp(2.8rem, 5vw, 4.4rem);
-      line-height: 1.08;
+      font-size: clamp(2.4rem, 4.5vw, 3.8rem);
+      line-height: 1.15;
       color: var(--text-primary);
-      margin-bottom: 24px;
-      letter-spacing: -0.5px;
+      margin-bottom: 22px;
     }
 
     .hero h1 em {
       font-style: italic;
       color: var(--gold-accent);
-      font-weight: 500;
     }
 
     .hero p {
-      font-size: 1.05rem;
+      font-size: 1.06rem;
       color: var(--text-secondary);
-      max-width: 500px;
-      margin-bottom: 38px;
-      font-weight: 300;
+      max-width: 520px;
+      margin-bottom: 34px;
+      font-weight: 400;
     }
 
     .hero-cta {
@@ -186,14 +185,14 @@
       background: var(--text-primary);
       color: #ffffff;
       text-decoration: none;
-      padding: 16px 32px;
-      font-size: 0.85rem;
-      letter-spacing: 1.5px;
+      padding: 16px 30px;
+      font-size: 0.88rem;
+      letter-spacing: 1.2px;
       text-transform: uppercase;
-      font-weight: 500;
+      font-weight: 600;
       border: 1px solid var(--text-primary);
       cursor: pointer;
-      transition: all 0.3s;
+      transition: all 0.25s;
     }
 
     .btn-brand:hover {
@@ -205,37 +204,36 @@
       background: transparent;
       color: var(--text-primary);
       text-decoration: none;
-      padding: 16px 28px;
-      font-size: 0.85rem;
-      letter-spacing: 1.5px;
-      text-transform: uppercase;
-      font-weight: 500;
-      border: 1px solid var(--line);
-      transition: border-color 0.3s;
+      padding: 16px 26px;
+      font-size: 0.9rem;
+      letter-spacing: 0.8px;
+      font-weight: 600;
+      border: 1px solid #cccccc;
+      transition: border-color 0.25s;
     }
 
     .btn-line:hover {
       border-color: var(--text-primary);
     }
 
-    /* Interactive Plan Estimator Card (Clean Luxury) */
+    /* Interactive Plan Estimator Card */
     .estimator-box {
       background: var(--bg-soft);
       border: 1px solid var(--line);
-      padding: 40px 36px;
+      padding: 36px 32px;
     }
 
     .estimator-box h3 {
-      font-family: 'Cormorant Garamond', serif;
-      font-size: 1.7rem;
+      font-family: 'Playfair Display', serif;
+      font-size: 1.65rem;
       margin-bottom: 6px;
       color: var(--text-primary);
     }
 
     .estimator-box p {
-      font-size: 0.85rem;
+      font-size: 0.92rem;
       color: var(--text-secondary);
-      margin-bottom: 28px;
+      margin-bottom: 26px;
     }
 
     .slider-head {
@@ -246,22 +244,24 @@
     }
 
     .slider-head span {
-      font-size: 0.8rem;
+      font-size: 0.82rem;
       text-transform: uppercase;
-      letter-spacing: 1.2px;
+      letter-spacing: 1px;
       color: var(--text-secondary);
+      font-weight: 600;
     }
 
     .slider-head strong {
-      font-family: 'Cormorant Garamond', serif;
-      font-size: 1.8rem;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1.55rem;
+      font-weight: 700;
       color: var(--gold-accent);
     }
 
     input[type="range"] {
       width: 100%;
       accent-color: var(--gold-accent);
-      margin-bottom: 26px;
+      margin-bottom: 24px;
       cursor: pointer;
     }
 
@@ -276,32 +276,36 @@
 
     .est-result div span {
       display: block;
-      font-size: 0.75rem;
+      font-size: 0.78rem;
       text-transform: uppercase;
       letter-spacing: 1px;
       color: var(--text-secondary);
+      font-weight: 600;
+      margin-bottom: 4px;
     }
 
     .est-result div strong {
-      font-family: 'Cormorant Garamond', serif;
-      font-size: 1.9rem;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1.55rem;
+      font-weight: 700;
       color: var(--text-primary);
     }
 
-    /* Subtle Divider Band */
+    /* Region Band */
     .region-band {
       border-top: 1px solid var(--line);
       border-bottom: 1px solid var(--line);
       background: var(--bg-soft);
-      padding: 24px 7%;
+      padding: 22px 7%;
       text-align: center;
     }
 
     .region-band p {
-      font-size: 0.8rem;
-      letter-spacing: 2.5px;
+      font-size: 0.85rem;
+      letter-spacing: 2px;
       text-transform: uppercase;
-      color: var(--text-secondary);
+      color: var(--text-primary);
+      font-weight: 600;
     }
 
     .region-band span {
@@ -309,57 +313,60 @@
       margin: 0 10px;
     }
 
-    /* Clean Content Sections */
+    /* Content Sections */
     .section-wrap {
-      padding: 100px 7%;
+      padding: 90px 7%;
       max-width: 1240px;
       margin: 0 auto;
     }
 
     .section-title {
-      max-width: 600px;
-      margin-bottom: 60px;
+      max-width: 620px;
+      margin-bottom: 52px;
     }
 
     .section-title h2 {
-      font-size: clamp(2.1rem, 3.8vw, 3rem);
-      line-height: 1.15;
+      font-size: clamp(2rem, 3.5vw, 2.75rem);
+      line-height: 1.18;
       margin-bottom: 14px;
     }
 
     .section-title p {
       color: var(--text-secondary);
-      font-weight: 300;
+      font-size: 1.02rem;
     }
 
-    /* Architectural 3-Column Grid (No Heavy Boxes) */
+    /* 3-Column Grid */
     .pillars {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
-      gap: 48px;
+      gap: 44px;
       border-top: 1px solid var(--line);
-      padding-top: 40px;
+      padding-top: 38px;
     }
 
     .pillar-num {
-      font-family: 'Cormorant Garamond', serif;
-      font-size: 1.1rem;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 1.5px;
       color: var(--gold-accent);
       display: block;
-      margin-bottom: 14px;
+      margin-bottom: 12px;
     }
 
     .pillar h3 {
-      font-family: 'Cormorant Garamond', serif;
-      font-size: 1.65rem;
+      font-family: 'Playfair Display', serif;
+      font-size: 1.5rem;
       margin-bottom: 12px;
-      font-weight: 600;
+      font-weight: 700;
+      color: var(--text-primary);
     }
 
     .pillar p {
       color: var(--text-secondary);
-      font-size: 0.94rem;
-      font-weight: 300;
+      font-size: 0.98rem;
+      line-height: 1.65;
     }
 
     /* Process Band */
@@ -373,12 +380,12 @@
     .contact-split {
       display: grid;
       grid-template-columns: 1fr 1.1fr;
-      gap: 70px;
+      gap: 64px;
       align-items: start;
     }
 
     .contact-detail {
-      margin-top: 32px;
+      margin-top: 30px;
       border-top: 1px solid var(--line);
     }
 
@@ -392,66 +399,72 @@
     }
 
     .detail-item span {
-      font-size: 0.78rem;
+      font-size: 0.8rem;
       text-transform: uppercase;
-      letter-spacing: 1.5px;
+      letter-spacing: 1.2px;
       color: var(--text-secondary);
+      font-weight: 600;
     }
 
     .detail-item a, .detail-item strong {
-      font-weight: 500;
+      font-weight: 600;
       color: var(--text-primary);
       text-decoration: none;
-      font-size: 0.98rem;
+      font-size: 1rem;
     }
 
     .detail-item a:hover {
       color: var(--gold-accent);
     }
 
-    /* Minimalist Form */
+    /* Clean Form */
     .clean-form {
       background: var(--bg-soft);
-      padding: 44px;
+      padding: 40px;
       border: 1px solid var(--line);
     }
 
     .clean-form h3 {
-      font-family: 'Cormorant Garamond', serif;
-      font-size: 1.85rem;
-      margin-bottom: 24px;
+      font-family: 'Playfair Display', serif;
+      font-size: 1.75rem;
+      margin-bottom: 22px;
+      color: var(--text-primary);
     }
 
     .field {
-      margin-bottom: 18px;
+      margin-bottom: 16px;
     }
 
-    .field input, .field select {
+    .field input {
       width: 100%;
-      padding: 14px 16px;
+      padding: 15px 16px;
       background: #ffffff;
-      border: 1px solid var(--line);
-      font-family: inherit;
-      font-size: 0.92rem;
+      border: 1px solid #d4cfc5;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 0.96rem;
       color: var(--text-primary);
       border-radius: 0;
     }
 
-    .field input:focus, .field select:focus {
+    .field input::placeholder {
+      color: #6b7280;
+    }
+
+    .field input:focus {
       outline: none;
       border-color: var(--gold-accent);
     }
 
     /* Footer */
     footer {
-      padding: 50px 7%;
+      padding: 44px 7%;
       border-top: 1px solid var(--line);
       display: flex;
       justify-content: space-between;
       align-items: center;
       flex-wrap: wrap;
       gap: 16px;
-      font-size: 0.82rem;
+      font-size: 0.88rem;
       color: var(--text-secondary);
     }
 
@@ -462,26 +475,26 @@
     @media (max-width: 900px) {
       .hero, .contact-split {
         grid-template-columns: 1fr;
-        gap: 44px;
+        gap: 40px;
       }
       .pillars {
         grid-template-columns: 1fr;
-        gap: 36px;
+        gap: 32px;
       }
       nav {
         display: none;
       }
       .hero {
-        padding: 64px 6%;
+        padding: 56px 6%;
       }
       .section-wrap {
-        padding: 68px 6%;
+        padding: 64px 6%;
       }
       .clean-form {
         padding: 28px 22px;
       }
       body {
-        padding-bottom: 56px;
+        padding-bottom: 58px;
       }
       .mobile-bar {
         display: flex;
@@ -497,10 +510,10 @@
         flex: 1;
         text-align: center;
         padding: 16px;
-        font-size: 0.82rem;
-        letter-spacing: 1.5px;
+        font-size: 0.85rem;
+        letter-spacing: 1.2px;
         text-transform: uppercase;
-        font-weight: 600;
+        font-weight: 700;
         text-decoration: none;
       }
       .m-call {
@@ -569,7 +582,7 @@
           </div>
           <div style="text-align: right;">
             <span>Redemption</span>
-            <strong style="font-size: 1.35rem; color: var(--gold-accent);">BIS 916 Gold</strong>
+            <strong style="font-size: 1.25rem; color: var(--gold-accent);">BIS 916 Gold</strong>
           </div>
         </div>
 
@@ -620,17 +633,17 @@
 
         <div class="pillars">
           <div class="pillar">
-            <span class="pillar-num">STEP I</span>
+            <span class="pillar-num">STEP 01</span>
             <h3>Define Your Budget</h3>
             <p>Select a comfortable monthly installment starting from ₹1,000 upwards.</p>
           </div>
           <div class="pillar">
-            <span class="pillar-num">STEP II</span>
+            <span class="pillar-num">STEP 02</span>
             <h3>Accumulate Steadily</h3>
             <p>Build your gold purchase value month by month with dedicated guidance.</p>
           </div>
           <div class="pillar">
-            <span class="pillar-num">STEP III</span>
+            <span class="pillar-num">STEP 03</span>
             <h3>Redeem Jewellery</h3>
             <p>Convert your matured plan value into BIS 916 hallmarked gold jewellery.</p>
           </div>
@@ -642,8 +655,8 @@
       <div class="contact-split">
         <div>
           <span class="eyebrow">Direct Desk</span>
-          <h2 style="font-size: clamp(2.1rem, 3.8vw, 3rem); line-height: 1.15; margin-bottom: 16px;">Begin your gold plan conversation.</h2>
-          <p style="color: var(--text-secondary); font-weight: 300;">
+          <h2 style="font-size: clamp(2rem, 3.5vw, 2.75rem); line-height: 1.18; margin-bottom: 16px;">Begin your gold plan conversation.</h2>
+          <p style="color: var(--text-secondary);">
             Available for in-person consultations across South &amp; Central Kerala, as well as telephone and WhatsApp advisory.
           </p>
 
@@ -675,16 +688,6 @@
             </div>
             <div class="field">
               <input type="tel" id="phone" placeholder="Mobile / WhatsApp Number" required />
-            </div>
-            <div class="field">
-              <select id="city">
-                <option value="">Preferred Location</option>
-                <option value="Thiruvananthapuram">Thiruvananthapuram</option>
-                <option value="Kollam">Kollam</option>
-                <option value="Kayamkulam">Kayamkulam</option>
-                <option value="Kottayam">Kottayam</option>
-                <option value="Ernakulam">Ernakulam</option>
-              </select>
             </div>
             <div class="field">
               <input type="text" id="budget" placeholder="Monthly Savings Goal (Optional)" />
@@ -729,14 +732,12 @@
       e.preventDefault();
       const name = document.getElementById("name").value.trim();
       const phone = document.getElementById("phone").value.trim();
-      const city = document.getElementById("city").value || "Not selected";
       const budget = document.getElementById("budget").value.trim() || "Not specified";
 
       const text =
         `Hello Abhilash, I would like a consultation on Gold Savings Plans.\n` +
         `Name: ${name}\n` +
         `Phone: ${phone}\n` +
-        `Location: ${city}\n` +
         `Goal: ${budget}`;
 
       window.open(`https://wa.me/917994947681?text=${encodeURIComponent(text)}`, "_blank", "noopener");
