@@ -1,425 +1,177 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-IN">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Abhilash S - Gold Plan Advisor | Kochi & Ernakulam</title>
-  <style>
-    :root {
-      --bg-dark: #141619;
-      --bg-card: #1d2025;
-      --bg-section: #181b20;
-      --gold: #d4af37;
-      --gold-light: #f0d378;
-      --text-main: #f4f5f7;
-      --text-muted: #b8bec8;
-      --border-gold: rgba(212, 175, 55, 0.35);
-    }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
-    body {
-      font-family: "Segoe UI", Roboto, Arial, sans-serif;
-      background-color: var(--bg-dark);
-      color: var(--text-main);
-      line-height: 1.6;
-    }
-
-    /* Header / Navbar */
-    header {
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      background: rgba(20, 22, 25, 0.95);
-      backdrop-filter: blur(8px);
-      border-bottom: 1px solid var(--border-gold);
-      padding: 16px 6%;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 12px;
-    }
-
-    .brand {
-      font-size: 1.15rem;
-      font-weight: 700;
-      color: var(--gold-light);
-      letter-spacing: 0.5px;
-      text-decoration: none;
-    }
-
-    nav {
-      display: flex;
-      gap: 22px;
-      flex-wrap: wrap;
-    }
-
-    nav a {
-      color: var(--text-main);
-      text-decoration: none;
-      font-size: 0.95rem;
-      transition: color 0.2s;
-    }
-
-    nav a:hover {
-      color: var(--gold-light);
-    }
-
-    /* Hero Banner */
-    .hero {
-      padding: 80px 6%;
-      text-align: center;
-      background: radial-gradient(circle at top, rgba(212, 175, 55, 0.18), transparent 65%),
-                  linear-gradient(180deg, #1b1e24 0%, #141619 100%);
-      border-bottom: 1px solid var(--border-gold);
-    }
-
-    .hero-badge {
-      display: inline-block;
-      padding: 6px 14px;
-      border: 1px solid var(--border-gold);
-      border-radius: 999px;
-      color: var(--gold-light);
-      font-size: 0.85rem;
-      margin-bottom: 18px;
-      background: rgba(212, 175, 55, 0.08);
-    }
-
-    .hero h1 {
-      font-size: clamp(2rem, 4.5vw, 3.1rem);
-      color: var(--gold-light);
-      margin-bottom: 16px;
-      line-height: 1.2;
-    }
-
-    .hero p {
-      max-width: 680px;
-      margin: 0 auto 28px;
-      color: var(--text-muted);
-      font-size: 1.05rem;
-    }
-
-    .btn-gold {
-      display: inline-block;
-      background: linear-gradient(135deg, #e5c158, #b88b1e);
-      color: #121316;
-      font-weight: 700;
-      padding: 14px 28px;
-      border-radius: 8px;
-      text-decoration: none;
-      border: none;
-      cursor: pointer;
-      font-size: 1rem;
-      transition: transform 0.2s, box-shadow 0.2s;
-    }
-
-    .btn-gold:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 8px 20px rgba(212, 175, 55, 0.25);
-    }
-
-    /* Sections */
-    section {
-      padding: 68px 6%;
-      max-width: 1150px;
-      margin: 0 auto;
-    }
-
-    .section-title {
-      text-align: center;
-      font-size: 1.9rem;
-      color: var(--gold-light);
-      margin-bottom: 12px;
-    }
-
-    .section-subtitle {
-      text-align: center;
-      color: var(--text-muted);
-      max-width: 650px;
-      margin: 0 auto 42px;
-    }
-
-    /* Grid Cards */
-    .grid-3 {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 24px;
-    }
-
-    .card {
-      background: var(--bg-card);
-      border: 1px solid var(--border-gold);
-      border-radius: 12px;
-      padding: 26px;
-    }
-
-    .card .step-num {
-      display: inline-block;
-      font-size: 0.9rem;
-      font-weight: 700;
-      color: var(--bg-dark);
-      background: var(--gold-light);
-      padding: 4px 10px;
-      border-radius: 6px;
-      margin-bottom: 14px;
-    }
-
-    .card h3 {
-      color: var(--gold-light);
-      font-size: 1.2rem;
-      margin-bottom: 10px;
-    }
-
-    .card p {
-      color: var(--text-muted);
-      font-size: 0.96rem;
-    }
-
-    /* About Box */
-    .about-box {
-      background: var(--bg-card);
-      border: 1px solid var(--border-gold);
-      border-radius: 14px;
-      padding: 36px;
-    }
-
-    .about-box p {
-      color: var(--text-muted);
-      margin-bottom: 18px;
-      font-size: 1rem;
-    }
-
-    .service-areas {
-      padding: 14px 18px;
-      background: rgba(212, 175, 55, 0.08);
-      border-left: 4px solid var(--gold);
-      border-radius: 6px;
-      color: var(--gold-light);
-      font-weight: 600;
-      font-size: 0.95rem;
-    }
-
-    /* Contact Layout */
-    .contact-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap: 28px;
-    }
-
-    .contact-info p {
-      margin-bottom: 12px;
-      color: var(--text-muted);
-    }
-
-    .contact-info strong {
-      color: var(--text-main);
-    }
-
-    .contact-info a {
-      color: var(--gold-light);
-      text-decoration: none;
-    }
-
-    .contact-info a:hover {
-      text-decoration: underline;
-    }
-
-    form {
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
-    }
-
-    input, textarea {
-      width: 100%;
-      padding: 12px 14px;
-      border-radius: 8px;
-      border: 1px solid rgba(255, 255, 255, 0.16);
-      background: #121418;
-      color: var(--text-main);
-      font-family: inherit;
-      font-size: 0.95rem;
-    }
-
-    input:focus, textarea:focus {
-      outline: none;
-      border-color: var(--gold);
-    }
-
-    .form-note {
-      font-size: 0.85rem;
-      color: var(--gold-light);
-      min-height: 20px;
-    }
-
-    /* Footer */
-    footer {
-      border-top: 1px solid var(--border-gold);
-      padding: 28px 6%;
-      text-align: center;
-      color: var(--text-muted);
-      font-size: 0.9rem;
-      background: #101215;
-    }
-  </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f9f6ef">
+  <meta name="description" content="Plan your gold jewellery purchase with Abhilash S. Get personal guidance on monthly gold savings plans in Kochi, Ernakulam, and nearby areas.">
+  <title>Abhilash S | Gold Plan Advisor in Kochi &amp; Ernakulam</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/cormorant-garamond.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/site.js" defer></script>
 </head>
-<body>
+<body id="top">
+  <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="icon-mark" viewBox="0 0 24 24"><path d="M12 2.7 21.3 12 12 21.3 2.7 12 12 2.7Z M12 7.5 16.5 12 12 16.5 7.5 12 12 7.5Z"/></symbol>
+    <symbol id="icon-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+    <symbol id="icon-up" viewBox="0 0 24 24"><path d="M12 20V4m-6 6 6-6 6 6"/></symbol>
+    <symbol id="icon-whatsapp" viewBox="0 0 24 24"><path d="M20.5 11.7a8.5 8.5 0 0 1-12.7 7.4L3 20.4l1.3-4.7a8.5 8.5 0 1 1 16.2-4Z"/><path d="M8.3 8.1c-.8.8-.4 2.6 1.4 4.4s3.6 2.3 4.5 1.6l.9-.8-2.1-1.2-.8.7c-1.2-.5-2-1.3-2.5-2.5l.6-.8-1.1-2-.9.6Z" stroke-linejoin="round"/></symbol>
+    <symbol id="icon-person" viewBox="0 0 24 24"><circle cx="12" cy="7" r="3.3"/><path d="M4.5 20v-1a5 5 0 0 1 5-5h5a5 5 0 0 1 5 5v1"/></symbol>
+    <symbol id="icon-terms" viewBox="0 0 24 24"><path d="M7 3h8l4 4v14H5V3h2Zm7 0v5h5M8.5 12h7m-7 4h7"/></symbol>
+    <symbol id="icon-pin" viewBox="0 0 24 24"><path d="M19 10c0 4.6-7 10.5-7 10.5S5 14.6 5 10a7 7 0 0 1 14 0Z"/><circle cx="12" cy="10" r="2.2"/></symbol>
+    <symbol id="icon-wallet" viewBox="0 0 24 24"><path d="M20 9V6H5a2 2 0 0 0 0 4h16v9H5a2 2 0 0 1-2-2V8m18 4h-5v5h5m-2.8-2.5h.1"/></symbol>
+    <symbol id="icon-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="icon-phone" viewBox="0 0 24 24"><path d="M7.7 3.7 5 5.2c-1.5 1-.2 5.4 3.8 9.5 4 4.1 8.5 5.6 9.6 4.1l1.8-2.5-4.8-3-1.7 1.7c-2.2-1-3.8-2.7-4.8-4.9l1.7-1.6-2.9-4.8Z"/></symbol>
+    <symbol id="icon-mail" viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="m4 7 8 6 8-6"/></symbol>
+    <symbol id="icon-menu" viewBox="0 0 24 24"><path d="M4 8h16M4 16h16"/></symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+  </svg>
 
-  <header>
-    <a href="#" class="brand">Abhilash S - Gold Plan Advisor</a>
-    <nav>
-      <a href="#why">Why Plan With Me</a>
-      <a href="#how">How It Works</a>
-      <a href="#about">About</a>
-      <a href="#contact">Contact</a>
-    </nav>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Abhilash S, Gold Plan Advisor — home">
+        <span class="brand-mark"><svg class="icon" aria-hidden="true"><use href="#icon-mark"/></svg></span>
+        <span class="brand-text"><span class="brand-name">Abhilash S</span><span class="brand-label">Gold Plan Advisor</span></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation" hidden>
+        <svg class="icon menu-open-icon" aria-hidden="true"><use href="#icon-menu"/></svg>
+        <svg class="icon menu-close-icon" aria-hidden="true"><use href="#icon-close"/></svg>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+        <a href="#why">Why plan with me</a>
+        <a href="#how">How it works</a>
+        <a href="#about">About</a>
+        <a class="button button-header" href="#contact">Get in touch <svg class="icon" aria-hidden="true"><use href="#icon-arrow"/></svg></a>
+      </nav>
+    </div>
   </header>
 
-  <section class="hero">
-    <div class="hero-badge">Service Area: Kochi | Ernakulam</div>
-    <h1>Smart Gold Savings Plans for Your Future</h1>
-    <p>
-      Plan your gold jewellery purchases systematically with transparent guidance,
-      clear terms, and flexible monthly options.
-    </p>
-    <a href="https://wa.me/917994947681?text=Hello%20Abhilash%2C%20I%20would%20like%20guidance%20on%20gold%20savings%20plans."
-       target="_blank" rel="noopener" class="btn-gold">
-      Book a Free Consultation
-    </a>
-  </section>
+  <main id="main" tabindex="-1">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow"><svg class="icon" aria-hidden="true"><use href="#icon-pin"/></svg> Kochi &amp; Ernakulam, Kerala</p>
+          <h1 id="hero-title">Your gold goals.<br><em>One month at a time.</em></h1>
+          <p class="hero-description">Planning for a wedding, a special gift, or jewellery for yourself? Find a monthly gold jewellery savings plan that fits your budget.</p>
+          <div class="hero-actions">
+            <a class="button button-gold" href="https://wa.me/917994947681?text=Hello%20Abhilash%2C%20I%E2%80%99d%20like%20guidance%20on%20gold%20savings%20plans.">
+              <svg class="icon" aria-hidden="true"><use href="#icon-whatsapp"/></svg> Chat on WhatsApp
+            </a>
+            <a class="text-link" href="#how">See how it works <svg class="icon" aria-hidden="true"><use href="#icon-arrow"/></svg></a>
+          </div>
+          <p class="hero-note">Free consultation · Online or locally</p>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="assets/gold-bangles.webp" srcset="assets/gold-bangles-small.webp 720w, assets/gold-bangles.webp 1440w" sizes="(max-width: 760px) 100vw, 57vw" width="1440" height="962" fetchpriority="high" alt="">
+      </div>
+    </section>
 
-  <section id="why">
-    <h2 class="section-title">Why Plan With Me?</h2>
-    <p class="section-subtitle">
-      Simple, honest advice to help you pick a monthly gold savings plan that fits your family goals.
-    </p>
-    <div class="grid-3">
-      <div class="card">
-        <h3>Personalized Guidance</h3>
-        <p>
-          Step-by-step help choosing monthly gold savings schemes suited to weddings,
-          gifting, or planned future purchases.
-        </p>
-      </div>
-      <div class="card">
-        <h3>100% Transparent Terms</h3>
-        <p>
-          Clear explanation of tenure, bonus or making-charge benefits, and maturity
-          rules before you start.
-        </p>
-      </div>
-      <div class="card">
-        <h3>Dedicated Local Support</h3>
-        <p>
-          Responsive support across Kochi, Ernakulam, and nearby areas by phone,
-          WhatsApp, or scheduled consultation.
-        </p>
-      </div>
+    <div class="benefit-band">
+      <ul class="container benefit-list" role="list" aria-label="At a glance">
+        <li><svg class="icon" aria-hidden="true"><use href="#icon-wallet"/></svg> Plan around your budget</li>
+        <li><svg class="icon" aria-hidden="true"><use href="#icon-terms"/></svg> Understand the terms</li>
+        <li><svg class="icon" aria-hidden="true"><use href="#icon-pin"/></svg> Speak to a local advisor</li>
+      </ul>
     </div>
-  </section>
 
-  <section id="how">
-    <h2 class="section-title">How It Works</h2>
-    <p class="section-subtitle">
-      A straightforward three-step approach to disciplined gold savings.
-    </p>
-    <div class="grid-3">
-      <div class="card">
-        <span class="step-num">STEP 01</span>
-        <h3>Choose Your Monthly Budget</h3>
-        <p>Pick a comfortable monthly savings amount that aligns with your household budget.</p>
+    <section class="section container" id="why" aria-labelledby="why-title">
+      <div class="section-intro">
+        <p class="eyebrow section-eyebrow">Why plan with me</p>
+        <h2 id="why-title">Know what you’re saving for.</h2>
+        <p>Get personal guidance on what to compare and what to ask before you choose a plan.</p>
       </div>
-      <div class="card">
-        <span class="step-num">STEP 02</span>
-        <h3>Save Consistently</h3>
-        <p>Stay on track through the plan tenure with clear reminders and guidance along the way.</p>
+      <div class="feature-grid">
+        <article class="feature">
+          <span class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#icon-person"/></svg></span>
+          <h3>Personal guidance</h3>
+          <p>Compare options based on the occasion, when you want to buy, and what you can comfortably set aside.</p>
+        </article>
+        <article class="feature">
+          <span class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#icon-terms"/></svg></span>
+          <h3>Terms in plain language</h3>
+          <p>Understand the plan duration, any benefits or charges, and what happens at maturity before you sign up.</p>
+        </article>
+        <article class="feature">
+          <span class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#icon-pin"/></svg></span>
+          <h3>Local support</h3>
+          <p>Talk through questions by phone or WhatsApp, or arrange a local consultation.</p>
+        </article>
       </div>
-      <div class="card">
-        <span class="step-num">STEP 03</span>
-        <h3>Redeem for Jewellery</h3>
-        <p>Use your accumulated savings at maturity toward BIS 916 hallmarked gold jewellery.</p>
+    </section>
+
+    <section class="section process" id="how" aria-labelledby="how-title">
+      <div class="container split-layout">
+        <div class="section-intro">
+          <p class="eyebrow section-eyebrow">How it works</p>
+          <h2 id="how-title">From a monthly budget to your next piece.</h2>
+          <p>Start with what you can afford and find out how a plan works before you commit.</p>
+          <a class="text-link" href="#contact">Talk through your options <svg class="icon" aria-hidden="true"><use href="#icon-arrow"/></svg></a>
+        </div>
+        <ol class="steps" role="list">
+          <li><span class="step-number" aria-hidden="true">01</span><div><h3>Choose your monthly budget</h3><p>Decide how much you can comfortably set aside each month.</p></div></li>
+          <li><span class="step-number" aria-hidden="true">02</span><div><h3>Save consistently</h3><p>Follow the chosen plan’s payment schedule and ask for guidance if you need it.</p></div></li>
+          <li><span class="step-number" aria-hidden="true">03</span><div><h3>Redeem toward jewellery</h3><p>At maturity, use your savings toward jewellery eligible under your plan’s terms.</p></div></li>
+        </ol>
       </div>
+    </section>
+
+    <section class="section container about" id="about" aria-labelledby="about-title">
+      <div class="about-panel">
+        <div class="about-art" aria-hidden="true"><span class="about-monogram">AS</span></div>
+        <div class="about-copy section-intro">
+          <p class="eyebrow section-eyebrow">Meet your advisor</p>
+          <h2 id="about-title">I’m Abhilash S.</h2>
+          <p>I help individuals and families compare monthly gold jewellery savings plans. We’ll talk about what you’re saving for, what you can set aside, and what you need to know before getting started.</p>
+          <p class="service-areas"><svg class="icon" aria-hidden="true"><use href="#icon-pin"/></svg> Kochi, Ernakulam, Thrissur and Kottayam</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="container split-layout contact-layout">
+        <div class="section-intro contact-copy">
+          <p class="eyebrow section-eyebrow">Get in touch</p>
+          <h2 id="contact-title">Let’s talk about your plans.</h2>
+          <p>Tell me what you’re saving for, or ask a question about a plan you’ve been considering.</p>
+          <address class="contact-details">
+            <a href="tel:+917994947681"><svg class="icon" aria-hidden="true"><use href="#icon-phone"/></svg> +91 79949 47681</a>
+            <a href="mailto:abhilashs.gold@gmail.com"><svg class="icon" aria-hidden="true"><use href="#icon-mail"/></svg> abhilashs.gold@gmail.com</a>
+            <span><svg class="icon" aria-hidden="true"><use href="#icon-clock"/></svg> Mon–Sat, 9:00 AM–6:00 PM IST</span>
+          </address>
+          <a class="text-link" href="https://wa.me/917994947681"><svg class="icon" aria-hidden="true"><use href="#icon-whatsapp"/></svg> Message me directly on WhatsApp</a>
+        </div>
+
+        <div class="inquiry-panel" id="inquiry-panel" hidden>
+          <h3>Quick inquiry</h3>
+          <p>Enter your details to prepare a WhatsApp message.</p>
+          <form id="inquiry-form">
+            <div class="form-row">
+              <div class="form-field"><label for="inquiry-name">Your name</label><input id="inquiry-name" name="name" autocomplete="name" maxlength="100" required></div>
+              <div class="form-field"><label for="inquiry-phone">Phone number</label><input id="inquiry-phone" name="phone" type="tel" autocomplete="tel" maxlength="28" placeholder="+91" required></div>
+            </div>
+            <div class="form-field"><label for="inquiry-budget">Monthly budget <span>(optional)</span></label><input id="inquiry-budget" name="budget" inputmode="numeric" maxlength="50" placeholder="e.g. ₹5,000"></div>
+            <div class="form-field"><label for="inquiry-message">Your question <span>(optional)</span></label><textarea id="inquiry-message" name="message" rows="3" maxlength="500" placeholder="e.g. I’m saving for a wedding in Kochi."></textarea></div>
+            <button class="button button-gold" type="submit"><svg class="icon" aria-hidden="true"><use href="#icon-whatsapp"/></svg> Continue to WhatsApp</button>
+            <p class="form-note">You can review your message in WhatsApp before sending it.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong>Abhilash S</strong><span>Gold Plan Advisor · Kerala</span></p>
+      <a class="text-link" href="#top">Back to top <svg class="icon" aria-hidden="true"><use href="#icon-up"/></svg></a>
     </div>
-  </section>
-
-  <section id="about">
-    <h2 class="section-title">About Abhilash S - Gold Plan Advisor</h2>
-    <div class="about-box">
-      <p>
-        I help individuals and families make informed decisions when choosing monthly gold
-        jewellery savings plans. Whether you are preparing ahead for a wedding or building
-        a steady savings habit for future jewellery needs, I focus on clarity, convenience,
-        and ongoing support.
-      </p>
-      <div class="service-areas">
-        Service Areas: Kochi | Ernakulam | Thrissur | Kottayam (Online &amp; Local Consultation Available)
-      </div>
-    </div>
-  </section>
-
-  <section id="contact">
-    <h2 class="section-title">Get in Touch</h2>
-    <p class="section-subtitle">
-      Have questions about monthly gold savings plans? Reach out directly or send an inquiry.
-    </p>
-    <div class="contact-grid">
-      <div class="card contact-info">
-        <h3>Contact Details</h3>
-        <p><strong>Advisor:</strong> Abhilash S</p>
-        <p><strong>Phone / WhatsApp:</strong> <a href="tel:+917994947681">+91 79949 47681</a></p>
-        <p><strong>Email:</strong> <a href="mailto:abhilashs.gold@gmail.com">abhilashs.gold@gmail.com</a></p>
-        <p><strong>Hours:</strong> Mon – Sat, 9:00 AM – 6:00 PM</p>
-      </div>
-
-      <div class="card">
-        <h3>Quick Inquiry</h3>
-        <form id="inquiryForm">
-          <input type="text" id="name" placeholder="Your Full Name" required />
-          <input type="tel" id="phone" placeholder="Phone / WhatsApp Number" required />
-          <input type="text" id="budget" placeholder="Preferred Monthly Budget (e.g., ₹5,000/month)" />
-          <textarea id="message" rows="3" placeholder="Your Location / Question (e.g., Kochi, wedding plan)"></textarea>
-          <button type="submit" class="btn-gold">Send via WhatsApp</button>
-          <div class="form-note" id="formStatus"></div>
-        </form>
-      </div>
-    </div>
-  </section>
-
-  <footer>
-    <p>Abhilash S - Gold Plan Advisor &bull; Kochi, Ernakulam</p>
   </footer>
 
-  <script>
-    const WHATSAPP_NUMBER = "917994947681";
-
-    document.getElementById("inquiryForm").addEventListener("submit", function (e) {
-      e.preventDefault();
-      const name = document.getElementById("name").value.trim();
-      const phone = document.getElementById("phone").value.trim();
-      const budget = document.getElementById("budget").value.trim();
-      const message = document.getElementById("message").value.trim();
-      const statusEl = document.getElementById("formStatus");
-
-      const text =
-        `Hello Abhilash, I would like to inquire about Gold Savings Plans.%0A` +
-        `Name: ${encodeURIComponent(name)}%0A` +
-        `Phone: ${encodeURIComponent(phone)}%0A` +
-        `Budget: ${encodeURIComponent(budget || "Not specified")}%0A` +
-        `Details: ${encodeURIComponent(message || "-")}`;
-
-      window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${text}`, "_blank", "noopener");
-      statusEl.textContent = "Opening WhatsApp with your inquiry details...";
-    });
-  </script>
-
+  <div class="mobile-contact" role="group" aria-label="Quick contact">
+    <a class="button button-header" href="tel:+917994947681"><svg class="icon" aria-hidden="true"><use href="#icon-phone"/></svg> Call</a>
+    <a class="button button-gold" href="https://wa.me/917994947681"><svg class="icon" aria-hidden="true"><use href="#icon-whatsapp"/></svg> WhatsApp</a>
+  </div>
 </body>
 </html>
